@@ -7,17 +7,16 @@ Static files served with GitHub Pages: no framework, no build step, no scripts (
 ## Structure
 
 * `index.html`: the whole page (Dutch)
-* `style.css`: all styling
-* `assets/img/`: logo and `og.jpg` for link previews
+* `style.css`: all styling, full-width colour blocks in the colours of the logo (pink, honey, leaf green). Text uses Futura where available, otherwise a system font
+* `assets/img/`: logo, the bee on the blossom (cut from the logo) and `og.jpg` for link previews
 * `assets/photos/`: jar and kiosk
-* `assets/fonts/`: self-hosted EB Garamond (SIL Open Font License)
 
 ## Sold out or open
 
-In `index.html`, change the line with `class="status closed"`:
+In `index.html`, change the text in `<p class="sold">`:
 
-* sold out: `<p class="status closed">Honing uitverkocht, tot in de lente!</p>`
-* open: `<p class="status">Het kioskje is open</p>`
+* sold out: `Uitverkocht, tot in de lente!`
+* open: `Het kioskje is open`
 
 ## Domain
 
