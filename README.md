@@ -10,7 +10,7 @@ Static files served with GitHub Pages: no framework, no build step, no scripts (
 * `style.css`: all styling, full-width colour blocks in the colours of the logo (pink, honey, leaf green). Text uses the self-hosted font Jost
 * `assets/img/`: logo, the bee on the blossom (cut from the logo) and `og.jpg` for link previews
 * `assets/photos/`: jar and kiosk
-* `assets/fonts/`: Jost, latin subset (The Jost Project Authors, SIL Open Font License 1.1, https://openfontlicense.org)
+* `assets/fonts/`: Jost, latin subset (The Jost Project Authors, SIL Open Font License 1.1, https://openfontlicense.org) and Dancing Script for the names in the footer (The Dancing Script Project Authors, same licence)
 
 ## Sold out or open
 

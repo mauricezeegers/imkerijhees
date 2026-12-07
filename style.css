@@ -1,3 +1,4 @@
+@font-face{font-family:'Dancing Script';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/dancing-script-latin-700.woff2) format('woff2')}
 @font-face{font-family:'Jost';font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/jost-latin-wght-normal.woff2) format('woff2')}
 *{box-sizing:border-box;margin:0;padding:0}html{-webkit-text-size-adjust:100%}
 body{background:#fff;color:#14120f;font:400 18px/1.55 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow-x:hidden}
@@ -34,3 +35,4 @@ a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
 .green h2{font-size:clamp(30px,4.2vw,60px)}
 .green>img{object-position:50% 12%}
 footer img{filter:brightness(1.03)}
+footer .sign{font-family:'Dancing Script',cursive;font-weight:700;font-size:clamp(30px,4vw,46px);line-height:1.2;margin-bottom:10px}
