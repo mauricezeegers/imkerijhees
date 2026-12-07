@@ -7,9 +7,10 @@ Static files served with GitHub Pages: no framework, no build step, no scripts (
 ## Structure
 
 * `index.html`: the whole page (Dutch)
-* `style.css`: all styling, full-width colour blocks in the colours of the logo (pink, honey, leaf green). Text uses Futura where available, otherwise a system font
+* `style.css`: all styling, full-width colour blocks in the colours of the logo (pink, honey, leaf green). Text uses the self-hosted font Jost
 * `assets/img/`: logo, the bee on the blossom (cut from the logo) and `og.jpg` for link previews
 * `assets/photos/`: jar and kiosk
+* `assets/fonts/`: Jost, latin subset (The Jost Project Authors, SIL Open Font License 1.1, https://openfontlicense.org)
 
 ## Sold out or open
 
